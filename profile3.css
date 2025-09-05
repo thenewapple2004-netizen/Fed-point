@@ -1,0 +1,319 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: transparent; 
+  position: relative; 
+}
+
+body::before {
+  content: "";
+  position: fixed; 
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('bg1.jpg') no-repeat center/cover;
+  opacity: 0.6;
+  z-index: -1; 
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure text readability */
+p, .card-text, .achievement-box p {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Section */
+.header-section {
+  background: transparent; 
+  color: white;
+  padding: 60px 0; 
+  text-align: center;
+}
+
+.header-section h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: rgb(29, 29, 29) ;
+  position: relative;
+  display: inline-block; 
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+
+.header-section p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+/* CEO Message */
+.ceo-section {
+  padding: 60px 0;
+  background: rgba(255, 255, 255, 0.8); 
+}
+
+.ceo-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.ceo-signature {
+  font-style: italic;
+  color: #6c757d;
+}
+
+/* Team Members */
+.team-section {
+  padding: 60px 0;
+  background: transparent; /* Fully transparent */
+}
+
+.team-card {
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  border: 1px solid rgba(0, 123, 255, 0.1); 
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  position: relative; 
+}
+
+.team-card:hover {
+  transform: translateY(-5px) scale(1.02); /* Lift and slight zoom */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2), 0 0 20px rgba(0, 123, 255, 0.7); /* Blue glow */
+}
+
+/* Ribbon Styles */
+.ribbon {
+  position: absolute;
+  top: 15px;
+  right: -10px;
+  background: rgba(0, 123, 255, 0.3); /* Semi-transparent crystal blue */
+  backdrop-filter: blur(10px); /* Glass effect */
+  border: 1px solid rgba(0, 123, 255, 0.2);
+  color: rgba(255, 255, 255, 0.95);
+  padding: 8px 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 10;
+  box-shadow: 
+    0 2px 8px rgba(0, 123, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transform: rotate(0deg);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.ribbon::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 0;
+  border-left: 10px solid rgba(0, 123, 255, 0.3);
+  border-bottom: 10px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.ribbon::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  border-right: 10px solid rgba(0, 123, 255, 0.3);
+  border-bottom: 10px solid transparent;
+  transition: all 0.3s ease;
+}
+
+
+.team-card:hover .ribbon {
+  background: rgba(0, 123, 255, 0.5);
+  box-shadow: 
+    0 4px 16px rgba(0, 123, 255, 0.4),
+    0 0 20px rgba(0, 123, 255, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+  border: 1px solid rgba(0, 123, 255, 0.4);
+}
+
+.team-card:hover .ribbon::before {
+  border-left-color: rgba(0, 123, 255, 0.5);
+}
+
+.team-card:hover .ribbon::after {
+  border-right-color: rgba(0, 123, 255, 0.5);
+}
+
+.team-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.team-card .card-body {
+  padding: 20px;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.team-card .card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.team-card .role {
+  font-size: 1rem;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.team-card .card-text {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.social-links a {
+  color: #6c757d;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #007bff;
+}
+
+/* Achievements Section */
+.achievements-section {
+  background: rgba(22, 36, 75, 0.2); /* Semi-transparent */
+  padding: 60px 0;
+  text-align: center;
+}
+
+.achievement-box {
+  padding: 20px;
+}
+
+.achievement-box h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.achievement-box p {
+  font-size: 1rem;
+  color: black;
+}
+
+/* Contact CTA */
+.cta-section {
+  padding: 60px 0;
+  text-align: center;
+  background: transparent; /* Fully transparent */
+}
+
+.btn-transparent {
+  background-color: transparent;
+  border: 2px solid #007bff;
+  color: #007bff;
+  padding: 10px 30px;
+  font-size: 1.1rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-transparent:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+h2 {
+  position: relative;
+  display: inline-block;
+  
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  
+  
+}
+
+/* Hover effects on sections */
+.header-section:hover h1,
+.ceo-section:hover h2,
+.team-section:hover h2,
+.achievements-section:hover h2,
+.cta-section:hover h2 {
+  transform: scale(1.05); 
+  text-shadow: 0 0 10px rgba(0, 123, 255, 0.7); 
+}
+
+.header-section:hover h1::after,
+.ceo-section:hover h2::after,
+.team-section:hover h2::after,
+.achievements-section:hover h2::after,
+.cta-section:hover h2::after {
+  width: 100%; /* Underline grows to text width */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .header-section h1 {
+    font-size: 2rem;
+  }
+
+  .ceo-img {
+    width: 100%;
+    height: 150px;
+  }
+
+  .team-img {
+    height: 180px;
+  }
+
+  .team-card {
+    margin-bottom: 20px;
+  }
+
+  .ribbon {
+    font-size: 0.7rem;
+    padding: 6px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .team-img {
+    height: 160px;
+  }
+
+  .ribbon {
+    font-size: 0.6rem;
+    padding: 5px 12px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    .footer-col {
+        flex: 0 0 100%; /* Make them take full width */
+        max-width: 100%;
+    }
+}

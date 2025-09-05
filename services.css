@@ -1,0 +1,116 @@
+/* Top Brands Section Styles */
+        .top-brands-section {
+            position: relative;
+            min-height: 100vh;
+            padding: 80px 0;
+            /* background-image: url(/ProfilePage/IT-background.jpg); */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .top-brands-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+           
+            z-index: 1;
+        }
+
+        .top-brands-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .brands-title {
+            text-align: center;
+            color: #111213;
+            font-weight: bold;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            transition: all 0.1s ease;
+            font-size: 2.5rem;
+        }
+
+        .top-brands-section:hover .brands-title {
+            color: #3498db;
+            text-shadow: 0 0 20px rgba(52, 152, 219, 0.8);
+            transform: scale(1.1);
+        }
+
+        .brand-card {
+            
+            border: none;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            
+            margin-bottom: 30px;
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(52, 152, 219, 0.4);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .brand-logo {
+            width: 300px;
+            height: 100px;
+            object-fit: contain;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            border-radius: 10px;
+        }
+
+        .brand-card:hover .brand-logo {
+            transform: scale(1.1);
+            filter: drop-shadow(0 5px 15px rgba(52, 152, 219, 0.3));
+        }
+
+        .brand-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin: 0;
+            transition: all 0.3s ease;
+        }
+
+        .brand-card:hover .brand-name {
+            color: #3498db;
+            text-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+        }
+
+
+
+body::before {
+    
+  content: "";
+  position: fixed; /* Fixed on scroll */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+   background: url('bg1.jpg') no-repeat center/cover;
+  opacity: 0.6; /* 50% opacity */
+  z-index: -1; /* Behind all content */
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    .footer-col {
+        flex: 0 0 100%; /* Make them take full width */
+        max-width: 100%;
+    }
+}
+.card{
+     height: 100%;
+}
